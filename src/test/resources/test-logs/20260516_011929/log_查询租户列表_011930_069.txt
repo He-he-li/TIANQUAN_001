@@ -1,0 +1,15 @@
+========================================
+测试用例: 查询租户列表
+执行时间: 2026-05-16 01:19:30
+耗时: 200 ms
+========================================
+
+【请求信息】
+GET /api/tenant/list?pageNum=1&pageSize=10
+Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOjIwNTUzMTY5NDkxNjAyODQxNjIsInRlbmFudElkIjoxLCJ1c2VybmFtZSI6ImFkbWluIiwic3ViIjoiYWRtaW4iLCJpYXQiOjE3Nzg4NjU1NjksImV4cCI6MTc3ODk1MTk2OX0.URzNhx50KsvpfFPYFf8rbt2GthWaZBvHQPjK5b72m03-BZi8KdjNKPDCCQOMs_JR
+
+【响应信息】
+Status: 200
+Body: {"code":200,"msg":"操作成功","data":{"total":23,"rows":[{"tenantId":2055333158580133888,"tenantName":"测试租户_SuperAdmin_20260516_010247","status":0,"expireTime":null,"accountCount":100,"quotaCpu":80,"quotaMemory":8192,"quotaStorage":1000,"delFlag":0,"createTime":"2026-05-15T17:03:05.910+00:00"},{"tenantId":2055333124891484160,"tenantName":"测试租户_20260516_010247","status":0,"expireTime":null,"accountCount":50,"quotaCpu":40,"quotaMemory":4096,"quotaStorage":500,"delFlag":0,"createTime":"2026-05-15T17:02:57.884+00:00"},{"tenantId":2055330195975462912,"tenantName":"测试租户_SuperAdmin_20260516_005103","status":0,"expireTime":null,"accountCount":100,"quotaCpu":80,"quotaMemory":8192,"quotaStorage":1000,"delFlag":0,"createTime":"2026-05-15T16:51:19.569+00:00"},{"tenantId":2055330167429029888,"tenantName":"测试租户_20260516_005103","status":0,"expireTime":null,"accountCount":50,"quotaCpu":40,"quotaMemory":4096,"quotaStorage":500,"delFlag":0,"createTime":"2026-05-15T16:51:12.766+00:00"},{"tenantId":2055329335220408320,"tenantName":"测试租户_SuperAdmin_20260516_004738","status":0,"expireTime":null,"accountCount":100,"quotaCpu":80,"quotaMemory":8192,"quotaStorage":1000,"delFlag":0,"createTime":"2026-05-15T16:47:54.349+00:00"},{"tenantId":2055329305587650560,"tenantName":"测试租户_20260516_004738","status":0,"expireTime":null,"accountCount":50,"quotaCpu":40,"quotaMemory":4096,"quotaStorage":500,"delFlag":0,"createTime":"2026-05-15T16:47:47.292+00:00"},{"tenantId":2055328459789561856,"tenantName":"测试租户_SuperAdmin_20260516_004409","status":0,"expireTime":null,"accountCount":100,"quotaCpu":80,"quotaMemory":8192,"quotaStorage":1000,"delFlag":0,"createTime":"2026-05-15T16:44:25.629+00:00"},{"tenantId":2055328428248395776,"tenantName":"测试租户_20260516_004409","status":0,"expireTime":null,"accountCount":50,"quotaCpu":40,"quotaMemory":4096,"quotaStorage":500,"delFlag":0,"createTime":"2026-05-15T16:44:18.113+00:00"},{"tenantId":2055326742733758464,"tenantName":"测试租户_SuperAdmin_20260516_003721","status":0,"expireTime":null,"accountCount":100,"quotaCpu":80,"quotaMemory":8192,"quotaStorage":1000,"delFlag":0,"createTime":"2026-05-15T16:37:36.251+00:00"},{"tenantId":2055326715454005248,"tenantName":"测试租户_20260516_003721","status":0,"expireTime":null,"accountCount":50,"quotaCpu":40,"quotaMemory":4096,"quotaStorage":500,"delFlag":0,"createTime":"2026-05-15T16:37:29.749+00:00"}]}}
+
+========================================

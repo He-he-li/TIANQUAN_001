@@ -1,0 +1,15 @@
+========================================
+测试用例: 查询用户列表
+执行时间: 2026-05-16 01:19:31
+耗时: 162 ms
+========================================
+
+【请求信息】
+GET /api/user/list?pageNum=1&pageSize=10
+Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOjIwNTUzMTY5NDkxNjAyODQxNjIsInRlbmFudElkIjoxLCJ1c2VybmFtZSI6ImFkbWluIiwic3ViIjoiYWRtaW4iLCJpYXQiOjE3Nzg4NjU1NzAsImV4cCI6MTc3ODk1MTk3MH0.xgaoHKKZH3y8sm9oq7gEU4ba3uWji1O1v0gD8zcbGCHOzbBJP8YaK8K2NOLC_0KE
+
+【响应信息】
+Status: 200
+Body: {"code":200,"msg":"操作成功","data":{"total":21,"rows":[{"userId":2055333137168850945,"tenantId":1,"username":"testUserForReset_20260516_010247","password":"$2a$10$rV601kCCT7cB3REG2GsqOO9UGPum0ltAzpWmIR9PdbumhYywKq8XS","orgId":1,"status":0,"delFlag":0,"createTime":"2026-05-15T17:03:00.807+00:00"},{"userId":2055333127635197953,"tenantId":1,"username":"testUser_20260516_010247","password":"$2a$10$93BfBKAO3X3erdtqOrrYXudlsCPnU/aJljn./JyAjgyraRaC3SFrW","orgId":1,"status":0,"delFlag":0,"createTime":"2026-05-15T17:02:58.543+00:00"},{"userId":2055330177554587649,"tenantId":1,"username":"testUserForReset_20260516_005103","password":"$2a$10$wiCfumBcNYFsVuG50bqChu3y3uDWDxSfwYlVDIIPXhilKH6gpBZba","orgId":1,"status":0,"delFlag":0,"createTime":"2026-05-15T16:51:15.178+00:00"},{"userId":2055330169795125249,"tenantId":1,"username":"testUser_20260516_005103","password":"$2a$10$IbxO0HDx958wntdjbSr/Uu1I3SFUmwOHAyMxAsTVPosmSdN5tPR7S","orgId":1,"status":0,"delFlag":0,"createTime":"2026-05-15T16:51:13.332+00:00"},{"userId":2055329316866641922,"tenantId":1,"username":"testUserForReset_20260516_004738","password":"$2a$10$sgWemy3nP/1Xml9G6Jp28OhrI6av9ULNjtV.MF37EmKpBQm3Q1C5S","orgId":1,"status":0,"delFlag":0,"createTime":"2026-05-15T16:47:49.977+00:00"},{"userId":2055329309149122561,"tenantId":1,"username":"testUser_20260516_004738","password":"$2a$10$tzFvUVrD8ZiqSs031NUhaOh6zusnXMNSxioMKHQxUL.qUboAecjmW","orgId":1,"status":0,"delFlag":0,"createTime":"2026-05-15T16:47:48.138+00:00"},{"userId":2055328441171554305,"tenantId":1,"username":"testUserForReset_20260516_004409","password":"$2a$10$ZOQBXxSgztlVmF1eU1FugOYAfUcLqHSefuhnIK98HEjKRha5TmsS6","orgId":1,"status":0,"delFlag":0,"createTime":"2026-05-15T16:44:21.199+00:00"},{"userId":2055328431398825986,"tenantId":1,"username":"testUser_20260516_004409","password":"$2a$10$wUIVVqwMmvU0c4fWbq5gDeRsk6S4v.iIf0aKXIqZDVpDzxtx0mJFG","orgId":1,"status":0,"delFlag":0,"createTime":"2026-05-15T16:44:18.864+00:00"},{"userId":2055326725172715522,"tenantId":1,"username":"testUserForReset_20260516_003721","password":"$2a$10$gX/8YapoGau1luPrCubWWuEebf2.5JmW0tT6TwrCA5UrjcFFxfPs.","orgId":1,"status":0,"delFlag":0,"createTime":"2026-05-15T16:37:32.078+00:00"},{"userId":2055326717618774017,"tenantId":1,"username":"testUser_20260516_003721","password":"$2a$10$Y/FXl1b46G5zen2kRBTHz.MV.7l90NNBdlgrilEOpvZcaGsKKAk8q","orgId":1,"status":0,"delFlag":0,"createTime":"2026-05-15T16:37:30.278+00:00"}]}}
+
+========================================

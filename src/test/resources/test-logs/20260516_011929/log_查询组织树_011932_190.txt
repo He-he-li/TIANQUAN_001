@@ -1,0 +1,15 @@
+========================================
+测试用例: 查询组织树
+执行时间: 2026-05-16 01:19:32
+耗时: 52 ms
+========================================
+
+【请求信息】
+GET /api/org/tree
+Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOjIwNTUzMTY5NDkxNjAyODQxNjIsInRlbmFudElkIjoxLCJ1c2VybmFtZSI6ImFkbWluIiwic3ViIjoiYWRtaW4iLCJpYXQiOjE3Nzg4NjU1NzIsImV4cCI6MTc3ODk1MTk3Mn0.dqnXTtp5Zpmrz0aXdEbD4nhJFgEWmEmUCCJOA2e2RfhnIBmwJfvkuSb7h9HBQRDK
+
+【响应信息】
+Status: 200
+Body: {"code":200,"msg":"操作成功","data":[{"orgId":2055316947704860674,"tenantId":1,"parentId":0,"ancestors":"0","orgName":"总公司","children":[{"orgId":2055316947801329665,"tenantId":1,"parentId":2055316947704860674,"ancestors":"0,2055316947704860674","orgName":"技术部","children":null,"id":2055316947801329665},{"orgId":2055316947839078401,"tenantId":1,"parentId":2055316947704860674,"ancestors":"0,2055316947704860674","orgName":"市场部","children":null,"id":2055316947839078401}],"id":2055316947704860674},{"orgId":2055322285040476161,"tenantId":1,"parentId":0,"ancestors":"0","orgName":"测试部门_20260516_001939","children":null,"id":2055322285040476161}]}
+
+========================================

@@ -1,0 +1,16 @@
+========================================
+测试用例: 导出登录日志
+执行时间: 2026-05-16 01:19:38
+耗时: 1295 ms
+========================================
+
+【请求信息】
+GET /api/log/login/export
+Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOjIwNTUzMTY5NDkxNjAyODQxNjIsInRlbmFudElkIjoxLCJ1c2VybmFtZSI6ImFkbWluIiwic3ViIjoiYWRtaW4iLCJpYXQiOjE3Nzg4NjU1NzYsImV4cCI6MTc3ODk1MTk3Nn0.nG_pfNjd282KQCsdDDPaFHk8nSc-5N440hHdi_cmfSvtZOpjN8Jg44z-Vb7SF_3G
+
+【响应信息】
+Status: 200
+Content-Type: application/octet-stream
+文件大小: 23131 bytes
+
+========================================

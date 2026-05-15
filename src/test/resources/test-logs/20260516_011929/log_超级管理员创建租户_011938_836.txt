@@ -1,0 +1,23 @@
+========================================
+测试用例: 超级管理员创建租户
+执行时间: 2026-05-16 01:19:38
+耗时: 184 ms
+========================================
+
+【请求信息】
+POST /api/auth/login
+Content-Type: application/json
+Body: {"username":"superAdmin","password":"123456","tenantId":0}
+
+---
+
+POST /api/tenant/add
+Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOjIwNTUzMTY5NDc0NDQ4MTM4MjYsInRlbmFudElkIjowLCJ1c2VybmFtZSI6InN1cGVyQWRtaW4iLCJzdWIiOiJzdXBlckFkbWluIiwiaWF0IjoxNzc4ODY1NTc4LCJleHAiOjE3Nzg5NTE5Nzh9.tmHDO15zl8-342W11S-vU_bdXN2XIgTnafaBmW9M6gTW4i0aWIvoePDYt6hMouMz
+Content-Type: application/json
+Body: {"tenantId":null,"tenantName":"测试租户_SuperAdmin_20260516_011916","status":null,"expireTime":null,"accountCount":100,"quotaCpu":80,"quotaMemory":8192,"quotaStorage":1000,"delFlag":null,"createTime":null}
+
+【响应信息】
+Status: 200
+Body: {"code":200,"msg":"操作成功","data":null}
+
+========================================

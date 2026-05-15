@@ -1,0 +1,17 @@
+========================================
+测试用例: 用户登录
+执行时间: 2026-05-16 01:19:29
+耗时: 145 ms
+========================================
+
+【请求信息】
+POST /api/auth/login
+Content-Type: application/json
+Body: {"username":"admin","password":"123456","tenantId":1}
+
+【响应信息】
+Status: 200
+Body: {"code":200,"msg":"操作成功","data":{"token":"eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOjIwNTUzMTY5NDkxNjAyODQxNjIsInRlbmFudElkIjoxLCJ1c2VybmFtZSI6ImFkbWluIiwic3ViIjoiYWRtaW4iLCJpYXQiOjE3Nzg4NjU1NjksImV4cCI6MTc3ODk1MTk2OX0.URzNhx50KsvpfFPYFf8rbt2GthWaZBvHQPjK5b72m03-BZi8KdjNKPDCCQOMs_JR","refreshToken":"eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOjIwNTUzMTY5NDkxNjAyODQxNjIsInRlbmFudElkIjoxLCJ1c2VybmFtZSI6ImFkbWluIiwic3ViIjoiYWRtaW4iLCJpYXQiOjE3Nzg4NjU1NjksImV4cCI6MTc3OTQ3MDM2OX0.MM9VhiN3RpwU0bBdhtmqQhMX4tfM8lWX9bA_awZxUkp9m3qIO6gllEwFqEplXW3b","expireTime":"2026-05-17 01:19:29","userInfo":{"userId":2055316949160284162,"username":"admin","orgId":2055316947704860674,"status":0},"roles":["super_admin"],"permissions":["system","system:tenant","system:tenant:list","system:tenant:add","system:tenant:edit","system:tenant:remove","system:user","system:user:list","system:user:add","system:user:edit","system:user:remove","system:role","system:role:list","system:role:add","system:role:edit","system:role:remove","system:permission","system:permission:list","system:permission:add","system:permission:edit","system:permission:remove","system:org","system:org:list","system:org:add","system:org:edit","system:org:remove"]}}
+Token: eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOjIwNTUzMTY5NDkxNjAyODQxNjIsInRlbmFudElkIjoxLCJ1c2VybmFtZSI6ImFkbWluIiwic3ViIjoiYWRtaW4iLCJpYXQiOjE3Nzg4NjU1NjgsImV4cCI6MTc3ODk1MTk2OH0.Vr-m-wUaG5aSpe-JYmz30sgjg191iw0P3DuD8vX0khV3ZiJcLSBgAuGn3-CWORm1
+
+========================================

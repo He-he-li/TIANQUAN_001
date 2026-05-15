@@ -1,0 +1,64 @@
+[ERROR] Tests run: 8, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 4.575 s <<< FAILURE! -- in com.example.auth_data_01.MultiTenantRoleTests
+[ERROR] com.example.auth_data_01.MultiTenantRoleTests.testSuperAdminViewAllTenants -- Time elapsed: 0.488 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 超级管理员应能看到所有租户（至少3个） ==> expected: <true> but was: <false>
+        at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+        at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+        at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+        at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+        at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+        at com.example.auth_data_01.MultiTenantRoleTests.testSuperAdminViewAllTenants(MultiTenantRoleTests.java:88)
+        at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+        at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+        at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+[ERROR] com.example.auth_data_01.MultiTenantRoleTests.testNormalUserLimitedPermissions -- Time elapsed: 0.517 s <<< FAILURE!
+java.lang.AssertionError: JSON path "$.code" expected:<200> but was:<500>
+        at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
+        at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
+        at org.springframework.test.util.JsonPathExpectationsHelper.assertValue(JsonPathExpectationsHelper.java:172)
+        at org.springframework.test.web.servlet.result.JsonPathResultMatchers.lambda$value$2(JsonPathResultMatchers.java:112)
+        at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+        at com.example.auth_data_01.MultiTenantRoleTests.testNormalUserLimitedPermissions(MultiTenantRoleTests.java:179)
+        at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+        at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+        at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+[ERROR] com.example.auth_data_01.MultiTenantRoleTests.testNormalUserCannotAddUser -- Time elapsed: 0.427 s <<< FAILURE!
+java.lang.AssertionError: Status expected:<403> but was:<200>
+        at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
+        at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
+        at org.springframework.test.web.servlet.result.StatusResultMatchers.lambda$matcher$9(StatusResultMatchers.java:640)
+        at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+        at com.example.auth_data_01.MultiTenantRoleTests.testNormalUserCannotAddUser(MultiTenantRoleTests.java:210)
+        at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+        at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+        at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+[INFO]
+[INFO] Results:
+[INFO]
+[ERROR] Failures:
+[ERROR]   AuthData01ApplicationTests.testOperLogList:1242 应该有操作日志记录（请先执行增删改操作触发@OperLog切面） ==> expected: <true> but was: <false>
+[ERROR]   MultiTenantRoleTests.testNormalUserCannotAddUser:210 Status expected:<403> but was:<200>
+[ERROR]   MultiTenantRoleTests.testNormalUserLimitedPermissions:179 JSON path "$.code" expected:<200> but was:<500>
+[ERROR]   MultiTenantRoleTests.testSuperAdminViewAllTenants:88 超级管理员应能看到所有租户（至少3个） ==> expected: <true> but was: <false>
+[INFO]
+[ERROR] Tests run: 36, Failures: 4, Errors: 0, Skipped: 0
+[INFO]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:02 min
+[INFO] Finished at: 2026-05-16T00:26:25+08:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.5:test (default-test) on project auth_data_01: There are test failures.
+[ERROR]
+[ERROR] See D:\Project\Backend_project\auth_data_01\target\surefire-reports for the individual test results.
+[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR]
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR]
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

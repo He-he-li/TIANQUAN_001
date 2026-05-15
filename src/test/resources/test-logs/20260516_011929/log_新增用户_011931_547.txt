@@ -1,0 +1,17 @@
+========================================
+测试用例: 新增用户
+执行时间: 2026-05-16 01:19:31
+耗时: 192 ms
+========================================
+
+【请求信息】
+POST /api/user/add
+Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOjIwNTUzMTY5NDkxNjAyODQxNjIsInRlbmFudElkIjoxLCJ1c2VybmFtZSI6ImFkbWluIiwic3ViIjoiYWRtaW4iLCJpYXQiOjE3Nzg4NjU1NzEsImV4cCI6MTc3ODk1MTk3MX0.I3_oiYazbZcD8z6sezfghw-9Wm7HsnhzNEtWYfkkp1LyLiH-UD_mERUBgExEgOV1
+Content-Type: application/json
+Body: {"userId":null,"username":"testUser_20260516_011916","password":"123456","orgId":1,"status":0,"roleIds":[1]}
+
+【响应信息】
+Status: 200
+Body: {"code":200,"msg":"操作成功","data":null}
+
+========================================

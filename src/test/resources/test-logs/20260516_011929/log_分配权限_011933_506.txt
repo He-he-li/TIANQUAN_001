@@ -1,0 +1,15 @@
+========================================
+测试用例: 分配权限
+执行时间: 2026-05-16 01:19:33
+耗时: 465 ms
+========================================
+
+【请求信息】
+POST /api/role/assignPerm?roleId=2055337298744651778&permissionIds=1,2,3,7,8
+Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOjIwNTUzMTY5NDkxNjAyODQxNjIsInRlbmFudElkIjoxLCJ1c2VybmFtZSI6ImFkbWluIiwic3ViIjoiYWRtaW4iLCJpYXQiOjE3Nzg4NjU1NzIsImV4cCI6MTc3ODk1MTk3Mn0.dqnXTtp5Zpmrz0aXdEbD4nhJFgEWmEmUCCJOA2e2RfhnIBmwJfvkuSb7h9HBQRDK
+
+【响应信息】
+Status: 200
+Body: {"code":200,"msg":"操作成功","data":null}
+
+========================================

@@ -1,0 +1,15 @@
+========================================
+测试用例: 查询登录日志
+执行时间: 2026-05-16 01:19:35
+耗时: 22 ms
+========================================
+
+【请求信息】
+GET /api/log/login/list?pageNum=1&pageSize=10
+Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOjIwNTUzMTY5NDkxNjAyODQxNjIsInRlbmFudElkIjoxLCJ1c2VybmFtZSI6ImFkbWluIiwic3ViIjoiYWRtaW4iLCJpYXQiOjE3Nzg4NjU1NzUsImV4cCI6MTc3ODk1MTk3NX0.gdduBMFL43t6SL1vuctWDkEgaQhzD64zeQuM4TBCz2AOLmBZXDpxFnftl4ioq2oL
+
+【响应信息】
+Status: 200
+Body: {"code":200,"msg":"操作成功","data":{"total":497,"rows":[{"id":2055337309293326338,"tenantId":1,"userId":2055316949160284162,"username":"admin","ipaddr":"127.0.0.1","status":0,"msg":"登录成功","traceId":"6b23028a-4463-47e2-b9ba-7b73cb1fd699","loginTime":"2026-05-15T17:19:35.518+00:00"},{"id":2055337308777426945,"tenantId":1,"userId":2055316949160284162,"username":"admin","ipaddr":"127.0.0.1","status":0,"msg":"登录成功","traceId":"f81b9645-b1bd-4770-bce9-629099754170","loginTime":"2026-05-15T17:19:35.404+00:00"},{"id":2055337308316053505,"tenantId":1,"userId":2055316949160284162,"username":"admin","ipaddr":"127.0.0.1","status":0,"msg":"登录成功","traceId":"d9d01109-cbc7-4120-a94e-07d284ad4b06","loginTime":"2026-05-15T17:19:35.293+00:00"},{"id":2055337307791765505,"tenantId":1,"userId":2055316949160284162,"username":"admin","ipaddr":"127.0.0.1","status":0,"msg":"登录成功","traceId":"096bedd9-6466-463d-a0cd-1edc797daaca","loginTime":"2026-05-15T17:19:35.167+00:00"},{"id":2055337306097266690,"tenantId":1,"userId":2055316949160284162,"username":"admin","ipaddr":"127.0.0.1","status":0,"msg":"登录成功","traceId":"162f25d5-4d8c-4ae0-85a1-e5ce145b0d07","loginTime":"2026-05-15T17:19:34.751+00:00"},{"id":2055337304583122946,"tenantId":1,"userId":2055316949160284162,"username":"admin","ipaddr":"127.0.0.1","status":0,"msg":"登录成功","traceId":"f04d7fd9-0b16-477a-9783-7aa114e80c96","loginTime":"2026-05-15T17:19:34.394+00:00"},{"id":2055337302477582338,"tenantId":1,"userId":2055316949160284162,"username":"admin","ipaddr":"127.0.0.1","status":0,"msg":"登录成功","traceId":"f94341ab-bc7e-45f5-9630-8d3feac9a5ae","loginTime":"2026-05-15T17:19:33.894+00:00"},{"id":2055337301693247490,"tenantId":1,"userId":2055316949160284162,"username":"admin","ipaddr":"127.0.0.1","status":0,"msg":"登录成功","traceId":"5cfd2d2f-4401-4054-a0ee-60aa6e583607","loginTime":"2026-05-15T17:19:33.708+00:00"},{"id":2055337298572685314,"tenantId":1,"userId":2055316949160284162,"username":"admin","ipaddr":"127.0.0.1","status":0,"msg":"登录成功","traceId":"96e11553-f7d7-4bf4-af6d-89880a38270f","loginTime":"2026-05-15T17:19:32.957+00:00"},{"id":2055337297763184641,"tenantId":1,"userId":2055316949160284162,"username":"admin","ipaddr":"127.0.0.1","status":0,"msg":"登录成功","traceId":"440261e6-1f4e-4b3c-b49a-81fd707d2b52","loginTime":"2026-05-15T17:19:32.768+00:00"}]}}
+
+========================================

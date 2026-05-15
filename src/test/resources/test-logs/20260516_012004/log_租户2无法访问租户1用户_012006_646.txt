@@ -1,0 +1,16 @@
+========================================
+测试用例: 租户2无法访问租户1用户
+执行时间: 2026-05-16 01:20:06
+耗时: 31 ms
+========================================
+
+【请求信息】
+GET /api/user/list?pageNum=1&pageSize=10
+Authorization: Bearer eyJhbGciOiJIUzM4NCJ9...
+
+【响应信息】
+Status: 200
+Total users: 1
+Body: {"code":200,"msg":"操作成功","data":{"total":1,"rows":[{"userId":2055316953249730561,"tenantId":2,"username":"tenant2Admin","password":"$2a$10$jhT.2B.vgKVla9LTOdfH/eGvfqn9PP5LHiYX28QT/Qz78eXKZi3jm","orgId":2055316951790112770,"status":0,"delFlag":0,"createTime":"2026-05-15T15:58:42.271+00:00"}]}}
+
+========================================

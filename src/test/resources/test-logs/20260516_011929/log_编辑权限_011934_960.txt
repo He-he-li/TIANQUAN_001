@@ -1,0 +1,17 @@
+========================================
+测试用例: 编辑权限
+执行时间: 2026-05-16 01:19:34
+耗时: 81 ms
+========================================
+
+【请求信息】
+POST /api/permission/edit
+Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOjIwNTUzMTY5NDkxNjAyODQxNjIsInRlbmFudElkIjoxLCJ1c2VybmFtZSI6ImFkbWluIiwic3ViIjoiYWRtaW4iLCJpYXQiOjE3Nzg4NjU1NzQsImV4cCI6MTc3ODk1MTk3NH0.QJtYwi7WHrm2fxJympJ5pS2KAu0iq3tY61Fjn-_0v9qH41Yk0VB1bVDQgBxa6lpr
+Content-Type: application/json
+Body: {"permissionId":2055337306416033794,"tenantId":null,"parentId":null,"permissionName":"测试菜单_已修改_20260516_011916","permissionCode":"test:menu:updated:20260516_011916","type":"M","component":"/test/menu/updated","delFlag":null}
+
+【响应信息】
+Status: 200
+Body: {"code":200,"msg":"操作成功","data":null}
+
+========================================

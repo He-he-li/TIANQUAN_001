@@ -1,0 +1,15 @@
+========================================
+测试用例: 删除权限
+执行时间: 2026-05-16 01:19:35
+耗时: 64 ms
+========================================
+
+【请求信息】
+POST /api/permission/remove?permissionId=2055337306416033794
+Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOjIwNTUzMTY5NDkxNjAyODQxNjIsInRlbmFudElkIjoxLCJ1c2VybmFtZSI6ImFkbWluIiwic3ViIjoiYWRtaW4iLCJpYXQiOjE3Nzg4NjU1NzQsImV4cCI6MTc3ODk1MTk3NH0.QJtYwi7WHrm2fxJympJ5pS2KAu0iq3tY61Fjn-_0v9qH41Yk0VB1bVDQgBxa6lpr
+
+【响应信息】
+Status: 200
+Body: {"code":200,"msg":"操作成功","data":null}
+
+========================================

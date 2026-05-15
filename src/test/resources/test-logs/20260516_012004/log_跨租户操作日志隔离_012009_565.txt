@@ -1,0 +1,15 @@
+========================================
+测试用例: 跨租户操作日志隔离
+执行时间: 2026-05-16 01:20:09
+耗时: 26 ms
+========================================
+
+【请求信息】
+GET /api/log/oper/list?pageNum=1&pageSize=10
+Authorization: Bearer eyJhbGciOiJIUzM4NCJ9...
+
+【响应信息】
+Status: 200
+Body: {"code":200,"msg":"操作成功","data":{"total":28,"rows":[{"id":2055337323184861185,"tenantId":0,"userId":2055316947444813826,"username":"superAdmin","ipaddr":"127.0.0.1","operType":"新增","operContent":"新增租户","dataBefore":null,"dataAfter":null,"traceId":"d365f3b0-77e1-472b-a5a7-ff08aeb31a31","operTime":"2026-05-15T17:19:38.826+00:00"},{"id":2055337307204562946,"tenantId":1,"userId":2055316949160284162,"username":"admin","ipaddr":"127.0.0.1","operType":"删除","operContent":"删除权限","dataBefore":null,"dataAfter":null,"traceId":"2f1c76d4-354a-46fa-ae16-8589ba4ea83c","operTime":"2026-05-15T17:19:35.017+00:00"},{"id":2055337306877407233,"tenantId":1,"userId":2055316949160284162,"username":"admin","ipaddr":"127.0.0.1","operType":"修改","operContent":"编辑权限","dataBefore":null,"dataAfter":null,"traceId":"dec86ef4-9234-4e72-883e-6e485ebe073d","operTime":"2026-05-15T17:19:34.948+00:00"},{"id":2055337306416033795,"tenantId":1,"userId":2055316949160284162,"username":"admin","ipaddr":"127.0.0.1","operType":"新增","operContent":"新增权限","dataBefore":null,"dataAfter":null,"traceId":"dc84d5f0-066b-4e6c-a652-622a83efcca5","operTime":"2026-05-15T17:19:34.838+00:00"},{"id":2055337305367457793,"tenantId":1,"userId":2055316949160284162,"username":"admin","ipaddr":"127.0.0.1","operType":"删除","operContent":"删除组织","dataBefore":null,"dataAfter":null,"traceId":"6793c188-bb8f-47f5-bf9f-f63532eaa59c","operTime":"2026-05-15T17:19:34.585+00:00"},{"id":2055337305107410946,"tenantId":1,"userId":2055316949160284162,"username":"admin","ipaddr":"127.0.0.1","operType":"修改","operContent":"编辑组织","dataBefore":null,"dataAfter":null,"traceId":"0ef73acc-164f-4914-ba11-13dc0418bb58","operTime":"2026-05-15T17:19:34.524+00:00"},{"id":2055337304776060929,"tenantId":1,"userId":2055316949160284162,"username":"admin","ipaddr":"127.0.0.1","operType":"新增","operContent":"新增组织","dataBefore":null,"dataAfter":null,"traceId":"ee63dea1-f462-4c81-8706-5f33a143b495","operTime":"2026-05-15T17:19:34.439+00:00"},{"id":2055337303987531778,"tenantId":1,"userId":2055316949160284162,"username":"admin","ipaddr":"127.0.0.1","operType":"修改","operContent":"重置密码","dataBefore":null,"dataAfter":null,"traceId":"3f6ce5b0-24de-4dbb-8971-c3ad81316dd3","operTime":"2026-05-15T17:19:34.251+00:00"},{"id":2055337303136088066,"tenantId":1,"userId":2055316949160284162,"username":"admin","ipaddr":"127.0.0.1","operType":"新增","operContent":"新增用户","dataBefore":null,"dataAfter":null,"traceId":"83a9124a-e6a8-4910-95b6-dc31b88bd5e8","operTime":"2026-05-15T17:19:34.055+00:00"},{"id":2055337300187492354,"tenantId":1,"userId":2055316949160284162,"username":"admin","ipaddr":"127.0.0.1","operType":"修改","operContent":"分配权限","dataBefore":null,"dataAfter":null,"traceId":"cf7d3984-d0fb-4fda-8063-c94228c6ee55","operTime":"2026-05-15T17:19:33.350+00:00"}]}}
+
+========================================

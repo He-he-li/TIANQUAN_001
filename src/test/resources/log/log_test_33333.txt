@@ -1,0 +1,249 @@
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@381c78ea] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@2076394230 wrapping org.postgresql.jdbc.PgConnection@755033c5] will not be managed by Spring
+==>  Preparing: SELECT user_id, tenant_id, username, password, org_id, status, del_flag, create_time FROM sys_user WHERE del_flag = 0 AND (tenant_id = ? AND username = ?) AND tenant_id = 1
+==> Parameters: 1(Long), admin(String)
+<==    Columns: user_id, tenant_id, username, password, org_id, status, del_flag, create_time
+<==        Row: 2055286222125367297, 1, admin, $2a$10$GqHrLhpAAfZ56M8mzAFQcOXE0wrxmLhvdp59SZBFiymRaIAherWVy, 2055286220879659010, 0, 0, 2026-05-15 21:56:35.327498
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@381c78ea]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@20c3be4c] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1075996770 wrapping org.postgresql.jdbc.PgConnection@755033c5] will not be managed by Spring
+==>  Preparing: SELECT id, tenant_id, user_id, role_id FROM sys_user_role WHERE (user_id = ? AND tenant_id = ?) AND tenant_id = 1
+==> Parameters: 2055286222125367297(Long), 1(Long)
+<==    Columns: id, tenant_id, user_id, role_id
+<==        Row: 2055286222192476161, 1, 2055286222125367297, 2055286220946767873
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@20c3be4c]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7dae9ff4] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@33227422 wrapping org.postgresql.jdbc.PgConnection@755033c5] will not be managed by Spring
+==>  Preparing: SELECT role_id, tenant_id, role_name, role_key, data_scope, admin_type, role_sort, del_flag FROM sys_role WHERE del_flag = 0 AND (role_id IN (?) AND tenant_id = ?) AND tenant_id = 1
+==> Parameters: 2055286220946767873(Long), 1(Long)
+<==    Columns: role_id, tenant_id, role_name, role_key, data_scope, admin_type, role_sort, del_flag
+<==        Row: 2055286220946767873, 1, 超级管理员, super_admin, 1, 0, 0, 0
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7dae9ff4]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@8a37c6a] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1058098963 wrapping org.postgresql.jdbc.PgConnection@755033c5] will not be managed by Spring
+==>  Preparing: SELECT id, tenant_id, user_id, role_id FROM sys_user_role WHERE (user_id = ? AND tenant_id = ?) AND tenant_id = 1
+==> Parameters: 2055286222125367297(Long), 1(Long)
+<==    Columns: id, tenant_id, user_id, role_id
+<==        Row: 2055286222192476161, 1, 2055286222125367297, 2055286220946767873
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@8a37c6a]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2cc224b7] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1857927480 wrapping org.postgresql.jdbc.PgConnection@755033c5] will not be managed by Spring
+==>  Preparing: SELECT role_id, tenant_id, role_name, role_key, data_scope, admin_type, role_sort, del_flag FROM sys_role WHERE del_flag = 0 AND (role_id IN (?) AND tenant_id = ?) AND tenant_id = 1
+==> Parameters: 2055286220946767873(Long), 1(Long)
+<==    Columns: role_id, tenant_id, role_name, role_key, data_scope, admin_type, role_sort, del_flag
+<==        Row: 2055286220946767873, 1, 超级管理员, super_admin, 1, 0, 0, 0
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2cc224b7]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2e33a4b0] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@325501822 wrapping org.postgresql.jdbc.PgConnection@755033c5] will not be managed by Spring
+==>  Preparing: SELECT id, tenant_id, role_id, permission_id FROM sys_role_permission WHERE (role_id IN (?) AND tenant_id = ?) AND tenant_id = 1
+==> Parameters: 2055286220946767873(Long), 1(Long)
+<==    Columns: id, tenant_id, role_id, permission_id
+<==        Row: 2055286222255390722, 1, 2055286220946767873, 2055286221076791297
+<==        Row: 2055286222322499586, 1, 2055286220946767873, 2055286221076791298
+<==        Row: 2055286222322499587, 1, 2055286220946767873, 2055286221143900161
+<==        Row: 2055286222322499588, 1, 2055286220946767873, 2055286221143900162
+<==        Row: 2055286222389608450, 1, 2055286220946767873, 2055286221143900163
+<==        Row: 2055286222389608451, 1, 2055286220946767873, 2055286221206814721
+<==        Row: 2055286222456717313, 1, 2055286220946767873, 2055286221206814722
+<==        Row: 2055286222456717314, 1, 2055286220946767873, 2055286221206814723
+<==        Row: 2055286222523826178, 1, 2055286220946767873, 2055286221273923585
+<==        Row: 2055286222523826179, 1, 2055286220946767873, 2055286221273923586
+<==        Row: 2055286222523826180, 1, 2055286220946767873, 2055286221273923587
+<==        Row: 2055286222590935041, 1, 2055286220946767873, 2055286221336838146
+<==        Row: 2055286222590935042, 1, 2055286220946767873, 2055286221336838147
+<==        Row: 2055286222653849601, 1, 2055286220946767873, 2055286221336838148
+<==        Row: 2055286222653849602, 1, 2055286220946767873, 2055286221403947010
+<==        Row: 2055286222720958466, 1, 2055286220946767873, 2055286221403947011
+<==        Row: 2055286222720958467, 1, 2055286220946767873, 2055286221403947012
+<==        Row: 2055286222783873026, 1, 2055286220946767873, 2055286221466861569
+<==        Row: 2055286222783873027, 1, 2055286220946767873, 2055286221466861570
+<==        Row: 2055286222850981890, 1, 2055286220946767873, 2055286221466861571
+<==        Row: 2055286222850981891, 1, 2055286220946767873, 2055286221529776129
+<==        Row: 2055286222850981892, 1, 2055286220946767873, 2055286221529776130
+<==        Row: 2055286222913896449, 1, 2055286220946767873, 2055286221592690689
+<==        Row: 2055286222913896450, 1, 2055286220946767873, 2055286221592690690
+<==        Row: 2055286222913896451, 1, 2055286220946767873, 2055286221659799553
+<==        Row: 2055286222981005313, 1, 2055286220946767873, 2055286221659799554
+<==      Total: 26
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2e33a4b0]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@20c3f386] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1044430497 wrapping org.postgresql.jdbc.PgConnection@755033c5] will not be managed by Spring
+==>  Preparing: SELECT permission_id, tenant_id, parent_id, permission_name, permission_code, type, component, del_flag FROM sys_permission WHERE del_flag = 0 AND (permission_id IN (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) AND tenant_id = ?) AND tenant_id = 1
+==> Parameters: 2055286221076791297(Long), 2055286221076791298(Long), 2055286221143900161(Long), 2055286221143900162(Long), 2055286221143900163(Long), 2055286221206814721(Long), 2055286221206814722(Long), 2055286221206814723(Long), 2055286221273923585(Long), 2055286221273923586(Long), 2055286221273923587(Long), 2055286221336838146(Long), 2055286221336838147(Long), 2055286221336838148(Long), 2055286221403947010(Long), 2055286221403947011(Long), 2055286221403947012(Long), 2055286221466861569(Long), 2055286221466861570(Long), 2055286221466861571(Long), 2055286221529776129(Long), 2055286221529776130(Long), 2055286221592690689(Long), 2055286221592690690(Long), 2055286221659799553(Long), 2055286221659799554(Long), 1(Long)
+<==    Columns: permission_id, tenant_id, parent_id, permission_name, permission_code, type, component, del_flag
+<==        Row: 2055286221076791297, 1, 0, 系统管理, system, M, , 0
+<==        Row: 2055286221076791298, 1, 2055286221076791297, 租户管理, system:tenant, M, /system/tenant, 0
+<==        Row: 2055286221143900161, 1, 2055286221076791298, 租户查询, system:tenant:list, A, , 0
+<==        Row: 2055286221143900162, 1, 2055286221076791298, 租户新增, system:tenant:add, A, , 0
+<==        Row: 2055286221143900163, 1, 2055286221076791298, 租户修改, system:tenant:edit, A, , 0
+<==        Row: 2055286221206814721, 1, 2055286221076791298, 租户删除, system:tenant:remove, A, , 0
+<==        Row: 2055286221206814722, 1, 2055286221076791297, 用户管理, system:user, M, /system/user, 0
+<==        Row: 2055286221206814723, 1, 2055286221206814722, 用户查询, system:user:list, A, , 0
+<==        Row: 2055286221273923585, 1, 2055286221206814722, 用户新增, system:user:add, A, , 0
+<==        Row: 2055286221273923586, 1, 2055286221206814722, 用户修改, system:user:edit, A, , 0
+<==        Row: 2055286221273923587, 1, 2055286221206814722, 用户删除, system:user:remove, A, , 0
+<==        Row: 2055286221336838146, 1, 2055286221076791297, 角色管理, system:role, M, /system/role, 0
+<==        Row: 2055286221336838147, 1, 2055286221336838146, 角色查询, system:role:list, A, , 0
+<==        Row: 2055286221336838148, 1, 2055286221336838146, 角色新增, system:role:add, A, , 0
+<==        Row: 2055286221403947010, 1, 2055286221336838146, 角色修改, system:role:edit, A, , 0
+<==        Row: 2055286221403947011, 1, 2055286221336838146, 角色删除, system:role:remove, A, , 0
+<==        Row: 2055286221403947012, 1, 2055286221076791297, 权限管理, system:permission, M, /system/permission, 0
+<==        Row: 2055286221466861569, 1, 2055286221403947012, 权限查询, system:permission:list, A, , 0
+<==        Row: 2055286221466861570, 1, 2055286221403947012, 权限新增, system:permission:add, A, , 0
+<==        Row: 2055286221466861571, 1, 2055286221403947012, 权限修改, system:permission:edit, A, , 0
+<==        Row: 2055286221529776129, 1, 2055286221403947012, 权限删除, system:permission:remove, A, , 0
+<==        Row: 2055286221529776130, 1, 2055286221076791297, 组织管理, system:org, M, /system/org, 0
+<==        Row: 2055286221592690689, 1, 2055286221529776130, 组织查询, system:org:list, A, , 0
+<==        Row: 2055286221592690690, 1, 2055286221529776130, 组织新增, system:org:add, A, , 0
+<==        Row: 2055286221659799553, 1, 2055286221529776130, 组织修改, system:org:edit, A, , 0
+<==        Row: 2055286221659799554, 1, 2055286221529776130, 组织删除, system:org:remove, A, , 0
+<==      Total: 26
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@20c3f386]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@78a4914d] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@620527965 wrapping org.postgresql.jdbc.PgConnection@755033c5] will not be managed by Spring
+==>  Preparing: INSERT INTO sys_login_log (id, tenant_id, user_id, username, ipaddr, status, msg, login_time) VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+==> Parameters: 2055286257063919617(Long), 1(Long), 2055286222125367297(Long), admin(String), 127.0.0.1(String), 0(Integer), 登录成功(String), 2026-05-15 21:56:43.712(Timestamp)
+<==    Updates: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@78a4914d]
+@BeforeEach获取Token成功: eyJhbGciOiJIUzM4NCJ9...
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1f7b4952] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@141582528 wrapping org.postgresql.jdbc.PgConnection@755033c5] will not be managed by Spring
+==>  Preparing: SELECT user_id, tenant_id, username, password, org_id, status, del_flag, create_time FROM sys_user WHERE user_id = ? AND del_flag = 0 AND tenant_id = 1
+==> Parameters: 2055286222125367297(Long)
+<==    Columns: user_id, tenant_id, username, password, org_id, status, del_flag, create_time
+<==        Row: 2055286222125367297, 1, admin, $2a$10$GqHrLhpAAfZ56M8mzAFQcOXE0wrxmLhvdp59SZBFiymRaIAherWVy, 2055286220879659010, 0, 0, 2026-05-15 21:56:35.327498
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1f7b4952]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4d048945] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@838970077 wrapping org.postgresql.jdbc.PgConnection@755033c5] will not be managed by Spring
+==>  Preparing: SELECT id, tenant_id, user_id, role_id FROM sys_user_role WHERE (user_id = ? AND tenant_id = ?) AND tenant_id = 1
+==> Parameters: 2055286222125367297(Long), 1(Long)
+<==    Columns: id, tenant_id, user_id, role_id
+<==        Row: 2055286222192476161, 1, 2055286222125367297, 2055286220946767873
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4d048945]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5b265379] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@803793969 wrapping org.postgresql.jdbc.PgConnection@755033c5] will not be managed by Spring
+==>  Preparing: SELECT role_id, tenant_id, role_name, role_key, data_scope, admin_type, role_sort, del_flag FROM sys_role WHERE del_flag = 0 AND (role_id IN (?) AND tenant_id = ?) AND tenant_id = 1
+==> Parameters: 2055286220946767873(Long), 1(Long)
+<==    Columns: role_id, tenant_id, role_name, role_key, data_scope, admin_type, role_sort, del_flag
+<==        Row: 2055286220946767873, 1, 超级管理员, super_admin, 1, 0, 0, 0
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5b265379]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5927fc8e] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1624044696 wrapping org.postgresql.jdbc.PgConnection@755033c5] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM sys_oper_log
+==> Parameters:
+<==    Columns: total
+<==        Row: 0
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5927fc8e]
+操作日志总数: 0
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /api/auth/login
+       Parameters = {}
+          Headers = [Content-Type:"application/json;charset=UTF-8", Content-Length:"53"]
+             Body = {"username":"admin","password":"123456","tenantId":1}
+    Session Attrs = {}
+
+Handler:
+             Type = com.example.auth_data_01.controller.AuthController
+           Method = com.example.auth_data_01.controller.AuthController#login(LoginRequest)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"code":200,"msg":"操作成功","data":{"token":"eyJhbGciOiJIUzM4NCJ9.eyJ0ZW5hbnRJZCI6MSwidXNlcm5hbWUiOiJhZG1pbiIsInVzZXJJZCI6MjA1NTI4NjIyMjEyNTM2NzI5Nywic3ViIjoiYWRtaW4iLCJpYXQiOjE3Nzg4NTM0MDMsImV4cCI6MTc3ODkzOTgwM30.x_VGcKe06xW-7JvzKOXwauL31mdpllcUmVH89_ZT_XNfl-ZD9_WmBCgfK2YJKwGL","refreshToken":"eyJhbGciOiJIUzM4NCJ9.eyJ0ZW5hbnRJZCI6MSwidXNlcm5hbWUiOiJhZG1pbiIsInVzZXJJZCI6MjA1NTI4NjIyMjEyNTM2NzI5Nywic3ViIjoiYWRtaW4iLCJpYXQiOjE3Nzg4NTM0MDMsImV4cCI6MTc3OTQ1ODIwM30.IeWfJHgIw34DJ3CB9E8Twlm6ENkU8A-DwSCmiqfi-7jslfXdEk8ldmVBc-kKz70z","expireTime":"2026-05-16 21:56:43","userInfo":{"userId":2055286222125367297,"username":"admin","orgId":2055286220879659010,"status":0},"roles":["super_admin"],"permissions":["system","system:tenant","system:tenant:list","system:tenant:add","system:tenant:edit","system:tenant:remove","system:user","system:user:list","system:user:add","system:user:edit","system:user:remove","system:role","system:role:list","system:role:add","system:role:edit","system:role:remove","system:permission","system:permission:list","system:permission:add","system:permission:edit","system:permission:remove","system:org","system:org:list","system:org:add","system:org:edit","system:org:remove"]}}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /api/log/oper/list
+       Parameters = {pageNum=[1], pageSize=[100]}
+          Headers = [Authorization:"Bearer eyJhbGciOiJIUzM4NCJ9.eyJ0ZW5hbnRJZCI6MSwidXNlcm5hbWUiOiJhZG1pbiIsInVzZXJJZCI6MjA1NTI4NjIyMjEyNTM2NzI5Nywic3ViIjoiYWRtaW4iLCJpYXQiOjE3Nzg4NTM0MDMsImV4cCI6MTc3ODkzOTgwM30.x_VGcKe06xW-7JvzKOXwauL31mdpllcUmVH89_ZT_XNfl-ZD9_WmBCgfK2YJKwGL"]
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = com.example.auth_data_01.controller.LogController
+           Method = com.example.auth_data_01.controller.LogController#operList(Integer, Integer)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"code":200,"msg":"操作成功","data":{"total":0,"rows":[]}}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+org.opentest4j.AssertionFailedError: 应该有操作日志记录 ==>
+Expected :true
+Actual   :false
+<Click to see difference>
+
+
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at com.example.auth_data_01.AuthData01ApplicationTests.testVerifyOperLogs(AuthData01ApplicationTests.java:1369)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+

@@ -1,0 +1,17 @@
+========================================
+测试用例: 新增角色
+执行时间: 2026-05-16 01:19:33
+耗时: 47 ms
+========================================
+
+【请求信息】
+POST /api/role/add
+Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOjIwNTUzMTY5NDkxNjAyODQxNjIsInRlbmFudElkIjoxLCJ1c2VybmFtZSI6ImFkbWluIiwic3ViIjoiYWRtaW4iLCJpYXQiOjE3Nzg4NjU1NzIsImV4cCI6MTc3ODk1MTk3Mn0.dqnXTtp5Zpmrz0aXdEbD4nhJFgEWmEmUCCJOA2e2RfhnIBmwJfvkuSb7h9HBQRDK
+Content-Type: application/json
+Body: {"roleName":"测试角色_20260516_011916","roleKey":"testRole_20260516_011916","dataScope":4,"adminType":1,"roleSort":10}
+
+【响应信息】
+Status: 200
+Body: {"code":200,"msg":"操作成功","data":null}
+
+========================================

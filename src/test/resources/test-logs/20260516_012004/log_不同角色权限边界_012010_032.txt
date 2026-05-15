@@ -1,0 +1,15 @@
+========================================
+测试用例: 不同角色权限边界
+执行时间: 2026-05-16 01:20:10
+耗时: 29 ms
+========================================
+
+【请求信息】
+GET /api/role/list?pageNum=1&pageSize=10
+Authorization: Bearer eyJhbGciOiJIUzM4NCJ9...
+
+【响应信息】
+Status: 200
+Body: {"code":200,"msg":"操作成功","data":[{"roleId":2055316947901992961,"tenantId":1,"roleName":"超级管理员","roleKey":"super_admin","dataScope":1,"adminType":0,"roleSort":0,"delFlag":0},{"roleId":2055316947901992962,"tenantId":1,"roleName":"系统管理员","roleKey":"system_admin","dataScope":1,"adminType":1,"roleSort":1,"delFlag":0},{"roleId":2055316947901992963,"tenantId":1,"roleName":"安全保密员","roleKey":"security_officer","dataScope":1,"adminType":2,"roleSort":2,"delFlag":0},{"roleId":2055316947901992964,"tenantId":1,"roleName":"安全审计员","roleKey":"auditor","dataScope":1,"adminType":3,"roleSort":3,"delFlag":0},{"roleId":2055316947969101826,"tenantId":1,"roleName":"普通用户","roleKey":"normal_user","dataScope":4,"adminType":9,"roleSort":10,"delFlag":0},{"roleId":2055316976628781057,"tenantId":1,"roleName":"测试角色_20260515_235833","roleKey":"testRole_20260515_235833","dataScope":4,"adminType":1,"roleSort":10,"delFlag":0},{"roleId":2055319704658628609,"tenantId":1,"roleName":"测试角色_20260516_000928","roleKey":"testRole_20260516_000928","dataScope":4,"adminType":1,"roleSort":10,"delFlag":0},{"roleId":2055323890938810369,"tenantId":1,"roleName":"测试角色_20260516_002604","roleKey":"testRole_20260516_002604","dataScope":4,"adminType":1,"roleSort":10,"delFlag":0},{"roleId":2055324856404791297,"tenantId":1,"roleName":"测试角色_20260516_002954","roleKey":"testRole_20260516_002954","dataScope":4,"adminType":1,"roleSort":10,"delFlag":0},{"roleId":2055326723318833153,"tenantId":1,"roleName":"测试角色_20260516_003721","roleKey":"testRole_20260516_003721","dataScope":4,"adminType":1,"roleSort":10,"delFlag":0},{"roleId":2055328438826938369,"tenantId":1,"roleName":"测试角色_20260516_004409","roleKey":"testRole_20260516_004409","dataScope":4,"adminType":1,"roleSort":10,"delFlag":0},{"roleId":2055329314962427905,"tenantId":1,"roleName":"测试角色_20260516_004738","roleKey":"testRole_20260516_004738","dataScope":4,"adminType":1,"roleSort":10,"delFlag":0},{"roleId":2055330175717482497,"tenantId":1,"roleName":"测试角色_20260516_005103","roleKey":"testRole_20260516_005103","dataScope":4,"adminType":1,"roleSort":10,"delFlag":0},{"roleId":2055333133813407745,"tenantId":1,"roleName":"测试角色_20260516_010247","roleKey":"testRole_20260516_010247","dataScope":4,"adminType":1,"roleSort":10,"delFlag":0},{"roleId":2055337298744651778,"tenantId":1,"roleName":"测试角色_20260516_011916","roleKey":"testRole_20260516_011916","dataScope":4,"adminType":1,"roleSort":10,"delFlag":0}]}
+
+========================================

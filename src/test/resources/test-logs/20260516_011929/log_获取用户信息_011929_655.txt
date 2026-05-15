@@ -1,0 +1,15 @@
+========================================
+测试用例: 获取用户信息
+执行时间: 2026-05-16 01:19:29
+耗时: 104 ms
+========================================
+
+【请求信息】
+GET /api/auth/getInfo
+Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOjIwNTUzMTY5NDkxNjAyODQxNjIsInRlbmFudElkIjoxLCJ1c2VybmFtZSI6ImFkbWluIiwic3ViIjoiYWRtaW4iLCJpYXQiOjE3Nzg4NjU1NjksImV4cCI6MTc3ODk1MTk2OX0.URzNhx50KsvpfFPYFf8rbt2GthWaZBvHQPjK5b72m03-BZi8KdjNKPDCCQOMs_JR
+
+【响应信息】
+Status: 200
+Body: {"code":200,"msg":"操作成功","data":{"adminType":0,"permissions":["system","system:tenant","system:tenant:list","system:tenant:add","system:tenant:edit","system:tenant:remove","system:user","system:user:list","system:user:add","system:user:edit","system:user:remove","system:role","system:role:list","system:role:add","system:role:edit","system:role:remove","system:permission","system:permission:list","system:permission:add","system:permission:edit","system:permission:remove","system:org","system:org:list","system:org:add","system:org:edit","system:org:remove"],"roles":["super_admin"],"dataScope":1,"user":{"userId":2055316949160284162,"tenantId":1,"username":"admin","password":"$2a$10$I3UpCrvE8Ar7I/3W3Q7o8Owdss89tV7dD6TA/QrhS9E6rchaBHani","orgId":2055316947704860674,"status":0,"delFlag":0,"createTime":"2026-05-15T15:58:41.337+00:00"}}}
+
+========================================

@@ -1,0 +1,17 @@
+========================================
+测试用例: 新增租户
+执行时间: 2026-05-16 01:19:30
+耗时: 367 ms
+========================================
+
+【请求信息】
+POST /api/tenant/add
+Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOjIwNTUzMTY5NDc0NDQ4MTM4MjYsInRlbmFudElkIjowLCJ1c2VybmFtZSI6InN1cGVyQWRtaW4iLCJzdWIiOiJzdXBlckFkbWluIiwiaWF0IjoxNzc4ODY1NTcwLCJleHAiOjE3Nzg5NTE5NzB9.Ti0v26mTPAuDFZgfhmt89JF2oL1WGQAAFbNGD-kE6NzyjNUckSWNfwvAk9bnD3a3
+Content-Type: application/json
+Body: {"tenantId":null,"tenantName":"测试租户_20260516_011916","status":null,"expireTime":null,"accountCount":50,"quotaCpu":40,"quotaMemory":4096,"quotaStorage":500,"delFlag":null,"createTime":null}
+
+【响应信息】
+Status: 200
+Body: {"code":200,"msg":"操作成功","data":null}
+
+========================================
